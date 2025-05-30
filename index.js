@@ -3,7 +3,7 @@ const path = require("path");
 const { glob } = require("glob");
 const { pipeline } = require("stream/promises");
 
-const baseDir = "../symbols/web";
+const baseDir = "../material-design-icons/symbols/web";
 const destinationDir = "copied_icons";
 fs.mkdirSync(destinationDir, { recursive: true });
 glob(`${baseDir}/*/`) // Match folders like "test2/1x_mobiledata/"
